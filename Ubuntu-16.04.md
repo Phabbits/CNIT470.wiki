@@ -10,6 +10,6 @@ iface ens33 inet static
   address 10.51.XX.30
   netmask 255.255.255.0
   gateway 10.51.20.1
-  nameservers 10.2.1.11 10.2.1.12
+  dns-nameservers 10.2.1.11 10.2.1.12
 ```
 - `systemctl restart networking` 
