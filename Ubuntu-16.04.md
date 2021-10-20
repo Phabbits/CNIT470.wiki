@@ -13,3 +13,19 @@ iface ens33 inet static
   dns-nameservers 10.2.1.11 10.2.1.12
 ```
 - `systemctl restart networking` 
+
+# Package Manager
+Per `man apt`, "update is used to download package information from all configured sources." This means, that it would not be considered patching or upgrading the system which is out of scope (like running `apt-get upgrade`). With this in mind, the repository can be fixed to allow the usage of `apt-get update` so that new packages can be installed.
+
+With the legacy machine, several signatures are invalid. Checking the sources we see it is using Ubuntu 12.04 sources, Precise Pangolin.
+
+Suggested fix:
+Copy `/etc/apt/sources.list` to `/etc/apt/sources.list.old`.
+Create a new `/etc/apt/sources.list` with:
+```
+deb https://us.archive.ubuntu.com/ubuntu/ xenial main restricted
+deb https://us.archive.ubuntu.com/ubuntu/ xenial universe
+deb https://us.archive.ubuntu.com/ubuntu/ xenial multiverse
+```
+Update.
+
