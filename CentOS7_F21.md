@@ -11,3 +11,11 @@ The device is set not to be managed by NetworkManager, so to connect with this n
 2. Edit `/etc/sysconfig/network-scripts/ifcfg-eth0, and change `NM_Controlled` to `yes`.
 3. `sudo systemctl restart network`
 The interface will now be managed by NetworkManager, and automatically connect with the `Wired` connection profile.
+
+# Package Manager
+The repositories for `yum` use an archive for version 4.9, and not version 7. One can replace the repos with the following commands, but be sure NOT to run `sudo yum update` as `yum` makes no distinction between `update` and `upgrade`. 
+
+1. Clone this repository into a convenient folder to get access to all the correct repo files. `git clone https://github.com/Phabbits/CNIT470/`
+3. `sudo mv /etc/yum.repos.d /etc/yum.repos.d.old`
+4. `sudo cp -r CNIT470/yum.repos.d /etc/yum.repos.d`
+5. You may check it works with `sudo yum update`, just be sure to answer `n` to the question whether to update.
