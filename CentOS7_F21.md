@@ -19,3 +19,9 @@ The repositories for `yum` use an archive for version 4.9, and not version 7. On
 3. `sudo mv /etc/yum.repos.d /etc/yum.repos.d.old`
 4. `sudo cp -r CNIT470/yum.repos.d /etc/yum.repos.d`
 5. You may check it works with `sudo yum update`, just be sure to answer `n` to the question whether to update.
+
+# Add Administrative User
+Following this, there are only two commands needed to run when signed in as `blueteam`.
+1. `sudo adduser X`
+2. `sudo passwd X`
+3. `sudo usermod -aG blueteam gabriel`
