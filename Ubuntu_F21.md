@@ -29,3 +29,11 @@ deb https://us.archive.ubuntu.com/ubuntu/ xenial multiverse
 ```
 Update.
 
+# Add Administrative User
+1. `sudo useradd -m -G adm,sudo _username_`
+2. `sudo passwd _username_`
+To check root privileges, sign in as `_username_` and run `sudo ls -la /root`
+
+To ensure we don't accidentally use the previously logged in person's account, add an account timeout:
+1. edit `~/.bashrc` and add `TMOUT=300` to set the timeout to 5 minutes (300 seconds)
+2. `source ~/.bashrc`
