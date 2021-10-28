@@ -22,6 +22,11 @@ The repositories for `yum` use an archive for version 4.9, and not version 7. On
 
 # Add Administrative User
 Following this, there are only two commands needed to run when signed in as `blueteam`.
-1. `sudo adduser X`
-2. `sudo passwd X`
-3. `sudo usermod -aG blueteam gabriel`
+1. `sudo adduser _username_`
+2. `sudo passwd _username_`
+3. `sudo usermod -aG wheel _username_`
+To check root privileges, sign in as `_username_` and run `sudo ls -la /root`
+
+To ensure we don't accidentally use the previously logged in person's account, add an account timeout:
+1. edit `~/.bash_profile` and add `TMOUT=300` to set the timeout to 5 minutes (300 seconds)
+2. `source ~/.bash_profile`
