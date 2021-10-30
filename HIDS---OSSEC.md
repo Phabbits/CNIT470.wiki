@@ -9,9 +9,14 @@
 `/var/ossec/bin/ossec-control restart`
 
 # Agent
+## Add server IP to conf
+Edit `/var/ossec/etc/ossec.conf`
+
 ## Import keys
 `sudo /var/ossec/bin/manage_agents`
 
+## Restart
+`/var/ossec/bin/ossec-control restart`
 
 ## Restart
 `/var/ossec/bin/ossec-control restart`
