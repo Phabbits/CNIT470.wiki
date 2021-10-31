@@ -2,6 +2,8 @@
 ## Manual
 Edit `/etc/syscofig/network-scripts/ifcfg-eth0` with the appropriate values.
 
+`sudo systemctl restart network`
+
 ## Using a network manager
 CentOS has the network manager NetworkManager built-in, which has the command line tool `nmcli`. The ethernet interface is `eth0`.
 
