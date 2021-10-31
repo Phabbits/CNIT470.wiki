@@ -46,3 +46,6 @@ From checking `journalctl` we can see that every minute a cron job is ran which 
 `/bin/sh -i` opens an interactive shell. The `2>&1` combines `stderr` and `stdout` into `stdout` per [Stack](https://stackoverflow.com/questions/818255/in-the-shell-what-does-21-mean).
 
 According to [Computer Hope](https://www.computerhope.com/unix/nc.htm), this line allows anyone connected to execute arbitrary commands.
+
+## `/usr/sbin`
+Executables used for maintenance and system administration
