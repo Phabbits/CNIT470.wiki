@@ -51,3 +51,7 @@ According to [Computer Hope](https://www.computerhope.com/unix/nc.htm), this lin
 
 ## `/usr/sbin`
 Executables used for maintenance and system administration
+
+# Better user logging
+Changed vim color by adding `.vimrc` with `:color desert` to `/etc/root` and `~/`.
+
