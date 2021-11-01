@@ -52,6 +52,11 @@ According to [Computer Hope](https://www.computerhope.com/unix/nc.htm), this lin
 ## `/usr/sbin`
 Executables used for maintenance and system administration
 
+# NTP
+`sudo datetimectl set-timezone America/Indiana/Indianapolis`
+
 # Better user logging
 Changed vim color by adding `.vimrc` with `:color desert` to `/etc/root` and `~/`.
+
+Edit `/etc/pam.d/login/` added `session  required  pam_mkhomedir.so skel=/etc/skel/ umask=0022`.
 
