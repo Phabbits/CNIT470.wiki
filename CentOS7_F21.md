@@ -60,3 +60,7 @@ Changed vim color by adding `.vimrc` with `:color desert` to `/etc/root` and `~/
 
 Edit `/etc/pam.d/login/` added `session  required  pam_mkhomedir.so skel=/etc/skel/ umask=0022`.
 
+# SSH
+Edit `/etc/ssh/sshd_config` uncomment `LOGLEVEL` set to `VERBOSE`.
+
+`sudo systemctl restart ssh`
