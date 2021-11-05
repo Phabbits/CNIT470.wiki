@@ -30,7 +30,7 @@ deb https://us.archive.ubuntu.com/ubuntu/ xenial multiverse
 Update.
 
 # Add Administrative User
-1. `sudo useradd -m -G adm,sudo _username_`
+1. `sudo useradd -m -G adm,sudo -s /bin/bash _username_`
 2. `sudo passwd _username_`
 To check root privileges, sign in as `_username_` and run `sudo ls -la /root`
 
