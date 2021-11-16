@@ -8,6 +8,9 @@
 ## Restart
 `/var/ossec/bin/ossec-control restart`
 
+## Integrity checks
+`sudo /var/ossec/bin/syscheck_control -i 001`
+
 # Agent
 ## Add server IP to conf
 Edit `/var/ossec/etc/ossec.conf`
